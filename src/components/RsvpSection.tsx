@@ -202,7 +202,7 @@ export function RsvpSection() {
                   maxLength={INVITATION_CONFIG.validation.rsvpMessageMax}
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  placeholder="Share a quick note with Sudhaker & Deepthi (optional)"
+                  placeholder="Share a quick note with Sudhakar & Deepthi (optional)"
                   className="w-full resize-none rounded-xl border border-[#B89B5E]/45 bg-white/95 px-4 py-3 text-sm text-[#14243D] outline-none transition focus:border-[#D4AF37] focus:ring-2 focus:ring-[#D4AF37]/25"
                 />
               </div>

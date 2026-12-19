@@ -1,6 +1,6 @@
 {
   "name": "Celebration of God's Grace",
-  "description": "A cinematic 3D scroll-based interactive Christian Thanksgiving Celebration invitation hosted by Sudhaker & Deepthi on Sunday, 20th December 2026 at SPG Church Community Hall, Jammalamadugu.",
+  "description": "A cinematic 3D scroll-based interactive Christian Thanksgiving Celebration invitation hosted by Sudhakar & Deepthi on Sunday, 20th December 2026 at SPG Church Community Hall, Jammalamadugu.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

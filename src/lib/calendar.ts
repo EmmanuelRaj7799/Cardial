@@ -86,7 +86,7 @@ export function downloadICSFile(filename = 'celebration-of-gods-grace.ics'): voi
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'BEGIN:VEVENT',
-    `UID:celebration-gods-grace-20261220@sudhaker-deepthi`,
+    `UID:celebration-gods-grace-20261220@sudhakar-deepthi`,
     `DTSTAMP:${now}`,
     `DTSTART:${start}`,
     `DTEND:${end}`,

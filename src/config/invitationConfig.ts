@@ -8,9 +8,9 @@ export const INVITATION_CONFIG = {
   invitationMessage:
     'With immense joy and heartfelt gratitude, we warmly invite you and your family to join us in thanking God for His endless love and grace.',
   hosts: {
-    first: 'Sudhaker',
+    first: 'Sudhakar',
     second: 'Deepthi',
-    combined: 'Sudhaker & Deepthi',
+    combined: 'Sudhakar & Deepthi',
     heading: 'Cordially Invited By',
     note1:
       'With grateful hearts, we invite you and your family to join us in celebrating the goodness, faithfulness and endless grace of our Almighty God.',
@@ -64,7 +64,7 @@ export const INVITATION_CONFIG = {
     rsvpEnabled: true,
   },
   shareMessage:
-    "You and your family are cordially invited to the Celebration of God's Grace on Sunday, 20th December 2026, at 11:30 AM at SPG Church Community Hall, SPG Church Premises, SPG Quarters, Jammalamadugu.\n\nJoin us in thanking God for His endless love and grace.\n\nWith Love & Prayers,\nSudhaker & Deepthi\n\nAll Glory to God! Hallelujah! Amen!",
+    "You and your family are cordially invited to the Celebration of God's Grace on Sunday, 20th December 2026, at 11:30 AM at SPG Church Community Hall, SPG Church Premises, SPG Quarters, Jammalamadugu.\n\nJoin us in thanking God for His endless love and grace.\n\nWith Love & Prayers,\nSudhakar & Deepthi\n\nAll Glory to God! Hallelujah! Amen!",
   assets: {
     heavenlyGarden:
       '/src/assets/images/heavenly_garden_backdrop_1797670680611.jpg',

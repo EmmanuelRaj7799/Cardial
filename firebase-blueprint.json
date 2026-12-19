@@ -2,7 +2,7 @@
   "entities": {
     "Blessing": {
       "title": "Blessing",
-      "description": "A guest blessing or prayer message submitted for Sudhaker & Deepthi. Moderated before public display.",
+      "description": "A guest blessing or prayer message submitted for Sudhakar & Deepthi. Moderated before public display.",
       "type": "object",
       "properties": {
         "guestName": {
@@ -51,7 +51,7 @@
         },
         "message": {
           "type": "string",
-          "description": "Optional note for Sudhaker & Deepthi.",
+          "description": "Optional note for Sudhakar & Deepthi.",
           "maxLength": 500
         },
         "createdAt": {
