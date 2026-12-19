@@ -1,0 +1,308 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FFFDF5;
+  --color-champagne: #D4AF37;
+  --color-antique: #B89B5E;
+  --color-pastel-blue: #DCEBF5;
+  --color-royal-navy: #14243D;
+  --color-sage: #A8B5A2;
+  --color-soft-cream: #F8F3E7;
+  --color-pearl: #FFFFFF;
+
+  --font-display: "Cinzel Decorative", Georgia, serif;
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-body-serif: "Playfair Display", Georgia, serif;
+  --font-script: "Great Vibes", "Allura", cursive;
+  --font-script-alt: "Allura", "Great Vibes", cursive;
+  --font-ui: "Poppins", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --ivory: #FFFDF5;
+  --cream: #F8F3E7;
+  --champagne: #D4AF37;
+  --antique: #B89B5E;
+  --pastel-blue: #DCEBF5;
+  --royal-navy: #14243D;
+  --sage: #A8B5A2;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FFFDF5;
+  color: #14243D;
+  font-family: var(--font-ui);
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #FFFDF5;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-heading {
+  font-family: var(--font-heading);
+}
+.font-body-serif {
+  font-family: var(--font-body-serif);
+}
+.font-script {
+  font-family: var(--font-script);
+}
+.font-ui {
+  font-family: var(--font-ui);
+}
+
+/* Luxury Metallic Gold Text (safe padding prevents clipping script ascenders/descenders) */
+.gold-text {
+  display: inline-block;
+  padding-top: 0.14em;
+  padding-bottom: 0.12em;
+  padding-inline: 0.1em;
+  background: linear-gradient(
+    135deg,
+    #8E6E2E 0%,
+    #C9A238 22%,
+    #F3DE8A 46%,
+    #D4AF37 64%,
+    #8F6E2A 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-text-embossed {
+  display: inline-block;
+  padding-top: 0.24em;
+  padding-bottom: 0.18em;
+  padding-inline: 0.18em;
+  line-height: 1.35;
+  background: linear-gradient(
+    135deg,
+    #8A6826 0%,
+    #C89F33 25%,
+    #F6E499 50%,
+    #C9A238 75%,
+    #846221 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 3px rgba(138, 104, 38, 0.28));
+}
+
+.gold-shimmer-text {
+  display: inline-block;
+  padding-top: 0.12em;
+  padding-bottom: 0.1em;
+  padding-inline: 0.08em;
+  background: linear-gradient(
+    110deg,
+    #8C6923 0%,
+    #D4AF37 30%,
+    #FFF0B3 50%,
+    #D4AF37 70%,
+    #8C6923 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 7s ease-in-out infinite;
+}
+
+@keyframes skyBreath {
+  0%, 100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.08) translate3d(-1.2%, -0.8%, 0);
+  }
+}
+
+.animate-sky-breath {
+  animation: skyBreath 28s ease-in-out infinite;
+}
+
+.gold-border-frame {
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow:
+    0 24px 60px -20px rgba(20, 36, 61, 0.14),
+    0 8px 24px -10px rgba(184, 155, 94, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.gold-button {
+  background: linear-gradient(135deg, #B89335 0%, #DFBE5D 48%, #B48B2D 100%);
+  color: #14243D;
+  box-shadow:
+    0 12px 28px -10px rgba(184, 147, 53, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 200ms ease;
+}
+
+.gold-button:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 18px 34px -10px rgba(184, 147, 53, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  filter: brightness(1.04);
+}
+
+.gold-button:active {
+  transform: translateY(0px) scale(0.985);
+}
+
+.gold-outline-button {
+  border: 1px solid rgba(184, 155, 94, 0.65);
+  color: #14243D;
+  background: rgba(255, 253, 245, 0.92);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 200ms ease,
+    border-color 200ms ease;
+}
+
+.gold-outline-button:hover {
+  background: #F8F3E7;
+  border-color: #D4AF37;
+  transform: translateY(-1px);
+}
+
+/* Tactile Cotton Paper Surface */
+.paper-surface {
+  background-color: rgba(255, 253, 245, 0.88);
+  background-image:
+    linear-gradient(180deg, rgba(255, 253, 245, 0.84), rgba(248, 243, 231, 0.86)),
+    url('/src/assets/images/ivory_cotton_texture_1797670682751.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Envelope 3D perspective */
+.perspective-1600 {
+  perspective: 1600px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Keyframes */
+@keyframes goldShimmer {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes slowSpinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes rayBreath {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes musicBar {
+  0%, 100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes petalFall {
+  0% {
+    transform: translate3d(0, -8vh, 0) rotateZ(0deg) rotateX(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  88% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate3d(var(--drift-x, 60px), 108vh, 0) rotateZ(320deg) rotateX(180deg);
+    opacity: 0;
+  }
+}
+
+.animate-slow-spin {
+  animation: slowSpin 38s linear infinite;
+}
+
+.animate-slow-spin-reverse {
+  animation: slowSpinReverse 52s linear infinite;
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+.animate-ray-breath {
+  animation: rayBreath 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-slow-spin,
+  .animate-slow-spin-reverse,
+  .animate-gentle-float,
+  .animate-ray-breath,
+  .gold-shimmer-text {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Balanced headlines */
+h1, h2, h3 {
+  text-wrap: balance;
+}

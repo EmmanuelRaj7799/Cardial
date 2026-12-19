@@ -1,0 +1,93 @@
+{
+  "entities": {
+    "Blessing": {
+      "title": "Blessing",
+      "description": "A guest blessing or prayer message submitted for Sudhaker & Deepthi. Moderated before public display.",
+      "type": "object",
+      "properties": {
+        "guestName": {
+          "type": "string",
+          "description": "Name of the guest leaving the blessing.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "message": {
+          "type": "string",
+          "description": "Heartfelt blessing or prayer message.",
+          "minLength": 2,
+          "maxLength": 600
+        },
+        "approved": {
+          "type": "boolean",
+          "description": "Moderation approval flag. Must be false upon guest submission; only verified host/admin may approve."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of creation."
+        }
+      },
+      "required": ["guestName", "message", "approved", "createdAt"]
+    },
+    "Rsvp": {
+      "title": "Rsvp",
+      "description": "Host-private RSVP response confirming attendance for Celebration of God's Grace.",
+      "type": "object",
+      "properties": {
+        "guestFullName": {
+          "type": "string",
+          "description": "Full name of the responding guest.",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "attendeesCount": {
+          "type": "number",
+          "description": "Number of attending family members or guests (0 if unable to attend, 1-20 if attending)."
+        },
+        "attendanceStatus": {
+          "type": "string",
+          "enum": ["attending", "unable"],
+          "description": "Whether the guest is joyfully attending or unable to attend."
+        },
+        "message": {
+          "type": "string",
+          "description": "Optional note for Sudhaker & Deepthi.",
+          "maxLength": 500
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of submission."
+        }
+      },
+      "required": ["guestFullName", "attendeesCount", "attendanceStatus", "message", "createdAt"]
+    },
+    "AdminMember": {
+      "title": "AdminMember",
+      "description": "Authorized host moderator account lookup document.",
+      "type": "object",
+      "properties": {
+        "role": {
+          "type": "string",
+          "enum": ["admin"],
+          "description": "Role granted to the verified host account."
+        }
+      },
+      "required": ["role"]
+    }
+  },
+  "firestore": {
+    "/blessings/{blessingId}": {
+      "schema": { "$ref": "#/entities/Blessing" },
+      "description": "Guest blessings and prayers awaiting moderation or approved for public display."
+    },
+    "/rsvps/{rsvpId}": {
+      "schema": { "$ref": "#/entities/Rsvp" },
+      "description": "Host-private RSVP responses."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminMember" },
+      "description": "Allowlisted host administrator UIDs."
+    }
+  }
+}
