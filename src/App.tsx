@@ -250,7 +250,7 @@ export default function App() {
                     <span className="mx-2 text-[#C9A238]" aria-hidden="true">·</span>{' '}
                     {INVITATION_CONFIG.date.timeDisplay}{' '}
                     <span className="mx-2 text-[#C9A238]" aria-hidden="true">·</span>{' '}
-                    Jammalamadugu
+                    Jammalamadugu, AP
                   </p>
                 </div>
 

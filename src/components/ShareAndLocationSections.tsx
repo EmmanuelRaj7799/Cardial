@@ -147,7 +147,7 @@ export function SaveTheDateSection() {
         </h2>
         <OrnamentalDivider className="my-6" />
         <p className="font-body-serif mx-auto max-w-xl text-base text-[#14243D]/80">
-          Sunday, 20th December 2026 · 11:30 AM IST · {INVITATION_CONFIG.venue.name}, Jammalamadugu.
+          Sunday, 20th December 2026 · 11:30 AM IST · {INVITATION_CONFIG.venue.name}, Jammalamadugu, AP.
         </p>
 
         <div className="mx-auto mt-10 grid max-w-3xl grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">

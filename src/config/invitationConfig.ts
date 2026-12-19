@@ -40,10 +40,10 @@ export const INVITATION_CONFIG = {
     addressLines: [
       'SPG Church Premises,',
       'SPG Quarters,',
-      'Jammalamadugu.',
+      'Jammalamadugu, AP.',
     ],
     fullAddress:
-      'SPG Church Community Hall, SPG Church Premises, SPG Quarters, Jammalamadugu',
+      'SPG Church Community Hall, SPG Church Premises, SPG Quarters, Jammalamadugu, AP, India',
     // Allow easy override with a verified Google Maps share URL when available
     verifiedGoogleMapsUrl: '' as string,
   },
@@ -64,7 +64,7 @@ export const INVITATION_CONFIG = {
     rsvpEnabled: true,
   },
   shareMessage:
-    "You and your family are cordially invited to the Celebration of God's Grace on Sunday, 20th December 2026, at 11:30 AM at SPG Church Community Hall, SPG Church Premises, SPG Quarters, Jammalamadugu.\n\nJoin us in thanking God for His endless love and grace.\n\nWith Love & Prayers,\nSudhakar & Deepthi\n\nAll Glory to God! Hallelujah! Amen!",
+    "You and your family are cordially invited to the Celebration of God's Grace on Sunday, 20th December 2026, at 11:30 AM at SPG Church Community Hall, SPG Church Premises, SPG Quarters, Jammalamadugu, AP.\n\nJoin us in thanking God for His endless love and grace.\n\nWith Love & Prayers,\nSudhakar & Deepthi\n\nAll Glory to God! Hallelujah! Amen!",
   assets: {
     heavenlyGarden:
       '/src/assets/images/heavenly_garden_backdrop_1797670680611.jpg',

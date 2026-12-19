@@ -146,7 +146,7 @@ async function renderInvitationCanvas(): Promise<HTMLCanvasElement> {
   ctx.font = '600 29px "Cormorant Garamond", Georgia, serif';
   ctx.fillText(INVITATION_CONFIG.venue.name, cx, 1076);
   ctx.font = '400 24px "Cormorant Garamond", Georgia, serif';
-  ctx.fillText('SPG Church Premises, SPG Quarters, Jammalamadugu.', cx, 1112);
+  ctx.fillText('SPG Church Premises, SPG Quarters, Jammalamadugu, AP.', cx, 1112);
 
   // Invited By
   ctx.fillStyle = '#6E5C35';
@@ -240,7 +240,7 @@ export function DownloadCardSection() {
             <p className="mt-1 text-[10px] leading-snug text-[#14243D]/80">
               {INVITATION_CONFIG.venue.name}
               <br />
-              SPG Church Premises, SPG Quarters, Jammalamadugu.
+              SPG Church Premises, SPG Quarters, Jammalamadugu, AP.
             </p>
             <p className="mt-2.5 text-[8px] tracking-[0.2em] text-[#6E5C35] uppercase">
               Invited By
